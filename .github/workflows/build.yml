@@ -22,11 +22,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0      # the launcher check compares commit dates
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
 
@@ -158,12 +158,12 @@ jobs:
     runs-on: windows-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # The Python the release carries, pinned to the patch release so each
       # release ships the same PSF-signed files. 3.12.10 is the last 3.12
       # with Windows binaries.
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12.10'
 
@@ -299,7 +299,7 @@ jobs:
         shell: bash
         run: python tools/package.py dist "$artifact"
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: github.ref_type != 'tag'
         with:
           name: ${{ env.artifact }}
@@ -307,7 +307,7 @@ jobs:
 
       # A tag's build goes to the sign job unzipped: the launcher is signed
       # before anything is packed.
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: github.ref_type == 'tag'
         with:
           name: unsigned
@@ -332,9 +332,9 @@ jobs:
     runs-on: ubuntu-latest
     environment: signing
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: unsigned
           path: dist
@@ -386,7 +386,7 @@ jobs:
       - name: Zip
         run: python3 tools/package.py dist "v-on-patcher-$GITHUB_REF_NAME"
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: v-on-patcher-${{ github.ref_name }}
           path: dist/*.zip
@@ -399,7 +399,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: v-on-patcher-${{ github.ref_name }}
           path: dist
