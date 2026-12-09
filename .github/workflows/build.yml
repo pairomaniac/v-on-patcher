@@ -90,6 +90,7 @@ jobs:
       # Separately, prove the C still builds and still exports what the
       # game imports. Nothing here compares against the committed blob.
       - name: Netplay DLL compiles
+        timeout-minutes: 10       # a stalled apt install fails here, not after the job's 6 hours
         run: |
           sudo apt-get install -y gcc-mingw-w64-i686 binutils-mingw-w64-i686
           i686-w64-mingw32-gcc -O2 -shared -o /tmp/dpctrl.dll \
