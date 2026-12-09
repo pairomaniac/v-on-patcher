@@ -22,7 +22,8 @@ VO_PFX_A=$HOME/Faugus/virtual-on
 VO_PFX_B=$HOME/Faugus/virtual-on-jp
 
 # How to run them: umu with a Proton, or plain wine. Unset, umu-run is
-# taken from PATH and a Proton-CachyOS build is looked for.
-#VO_UMU=/usr/bin/umu-run
+# taken from PATH, else Faugus's own copy, and a Proton-CachyOS build is
+# looked for.
+#VO_UMU=$HOME/.local/share/faugus-launcher/umu-run
 #VO_PROTON="$HOME/.steam/root/compatibilitytools.d/Proton-CachyOS Latest"
 #VO_WINE=/usr/bin/wine

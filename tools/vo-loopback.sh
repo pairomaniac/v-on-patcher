@@ -23,7 +23,7 @@
 #
 #   VO_GAME_A  VO_GAME_B    the two game folders          (required)
 #   VO_PFX_A   VO_PFX_B     their Wine prefixes           (required)
-#   VO_UMU                  umu-run, if not on PATH
+#   VO_UMU                  umu-run; unset, PATH, then Faugus's own copy
 #   VO_PROTON               Proton directory; a Proton-CachyOS build is
 #                           looked for when this is unset
 #   VO_WINE                 plain wine instead of umu, for a normal prefix
@@ -40,7 +40,8 @@ GAME_A=${VO_GAME_A:-}
 GAME_B=${VO_GAME_B:-}
 PFX_A=${VO_PFX_A:-}
 PFX_B=${VO_PFX_B:-}
-UMU=${VO_UMU:-$(command -v umu-run || true)}
+FAUGUS_UMU=$HOME/.local/share/faugus-launcher/umu-run    # the one Faugus downloads and runs games with
+UMU=${VO_UMU:-$(command -v umu-run || { [ -x "$FAUGUS_UMU" ] && echo "$FAUGUS_UMU"; } || true)}
 PROTON=${VO_PROTON:-}
 WINE=${VO_WINE:-}
 
