@@ -56,7 +56,8 @@ Versions, as measured rather than promised: nasm 2.14.02, 2.15.05,
 committed bytes - the constructs where 3.x changed its output, the
 prefix order on `rep stosw` and `rep movsw` and `movsx eax, ax` shortened
 to `cwde`, are pinned in `asm/ui.asm` and `asm/bosses.asm` - and the
-full `asm` check is green under 2.16.01 and 3.02. Older nasm is untested.
+full `asm` check is green under 2.16.01, 3.01 and 3.02. CI builds 3.02 from
+source. Older nasm is untested.
 capstone 4.0.2 and 5.0.7 regenerate identical `UI_REFS`. pyflakes and
 python carry no floor anyone has hit.
 
