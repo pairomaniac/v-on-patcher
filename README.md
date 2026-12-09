@@ -484,7 +484,6 @@ the game asks for tracks by number.
 | --- | --- |
 | **Widescreen machine select** | Cosmetic only. The hangar floor does not reach the bottom left corner. After a continue on a space stage in one player, the gap shows a slice of stars. On 2P's full machine select it is black, on every version. |
 | **Widescreen machine select** | Cosmetic only. On 2P's full machine select, machines pop in at the edges of the view on the four `v_on.exe` versions. |
-| **PowerVR version** | It has not been tried on Windows or on a real PowerVR card. |
 | **Playable bosses** | The CPU's Z-Gradt may get stuck at the arena's edge, and its movement and attacks can differ from the unpatched game. Under investigation. |
 
 ## Troubleshooting internet play
