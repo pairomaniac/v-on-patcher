@@ -5699,6 +5699,7 @@ JPRE.sites = {
     0x00094eaf: (0x00093997, '3f340000'),
     0x00095217: (0x00093d38, '4d484900'),
     0x00095213: (0x00093d34, '1e484900'),
+    0x0009520f: (0x00093d30, '1e484900'),
     0x00096731: (0x00095290, '3f5e4900'),
     0x00096735: (0x00095294, '655e4900'),
     0x00095bdc: (0x0009473b, '87524900'),
@@ -6013,6 +6014,7 @@ OEM.sites = {
     0x00094eaf: (0x00094d4f, 'c5330000'),
     0x00095217: (0x000950b7, 'e15b4900'),
     0x00095213: (0x000950b3, 'b85b4900'),
+    0x0009520f: (0x000950af, 'b85b4900'),
     0x00096731: (0x000965d0, '7f714900'),
     0x00096735: (0x000965d4, 'a5714900'),
     0x00095bdc: (0x00095a7b, 'c7654900'),
@@ -6653,6 +6655,7 @@ JP.sites = {
     0x00094eaf: (0x00094e4f, 'c5330000'),
     0x00095217: (0x000951b7, 'e15c4900'),
     0x00095213: (0x000951b3, 'b85c4900'),
+    0x0009520f: (0x000951af, 'b85c4900'),
     0x00096731: (0x000966d0, '7f724900'),
     0x00096735: (0x000966d4, 'a5724900'),
     0x00095bdc: (0x00095b7b, 'c7664900'),
@@ -6829,6 +6832,7 @@ PVR.sites = {
     0x00094eaf: (0x0012432b, '2a330000'),
     0x00095217: (0x00124631, '71515200'),
     0x00095213: (0x0012462d, '89515200'),
+    0x0009520f: (0x00124629, '89515200'),
     0x00096731: (0x00125b2f, 'e3665200'),
     0x00096735: (0x00125b33, '04675200'),
     0x00095bdc: (0x00124fe4, '305b5200'),
@@ -20385,6 +20389,10 @@ FEATURES = [
          # not fail the joystick-presence check, or the saved device resets
          # at every launch.
          (0x00095213, '185d4900', abs32('JOYCHECKOK')),
+         # and device 2, twin-stick, which reads the pad through XInput. A
+         # failed check forces both players to Gamepad and skips the ini
+         # load, and with it the stick deadzones, which then stay 0.
+         (0x0009520f, '185d4900', abs32('JOYCHECKOK')),
          # The device page's OK handler counts the joysticks enumerated at
          # startup and spends one per selection, refusing the page if a
          # counter goes negative. Twin-stick reads the pad through XInput

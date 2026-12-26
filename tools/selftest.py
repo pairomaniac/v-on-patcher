@@ -27,11 +27,11 @@ import sys
 # Everything ticked, per build: retail, the Japanese rerelease, the OEM,
 # the Japanese original, and the PowerVR build with what it takes.
 EXPECTED_ALL = {
-    'a464b0ff32d5bab499f265e45658504e': 'a1b0c04977d3d80b8e3abc4ac478c66c',
-    'd19320bdc3381a48228990907910a391': 'f2d5ae73f00828c73e27a0e60ee8252c',
-    '4c70f780a7f0d98d74be62304fb99021': '6a17c0632ede0a0ebb62962261452520',
-    '9764d946ffc8cee94788707c91753478': '553b1dc2b2fa4cb7630124e8a331cf5e',
-    '383d3bff66504954f84924a0b41dc3fa': 'a4666132a9dc66bd41704fda2b88f90c',
+    'a464b0ff32d5bab499f265e45658504e': '5c4d955162f4d9a4fbf2c23d1414daae',
+    'd19320bdc3381a48228990907910a391': '98d4e58cd8e84004f14c6c0bd60d5d6d',
+    '4c70f780a7f0d98d74be62304fb99021': 'e220bcf09ad9cc0d70137b1bc122b1db',
+    '9764d946ffc8cee94788707c91753478': '7b4132deb757e13d391eba07a4f46fad',
+    '383d3bff66504954f84924a0b41dc3fa': 'f370c0b9a694b46a2fcd06cb29d4bd2a',
 }
 
 HERE = os.path.dirname(os.path.abspath(__file__))

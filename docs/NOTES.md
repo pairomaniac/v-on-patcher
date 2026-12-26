@@ -484,9 +484,15 @@ picks the F7 page, and `0x495e0f` validates the device saved in `v_on.ini`
 at startup.
 
 The picker skips device slots whose name pointer is null, so hiding the
-legacy profiles is zeroing the rest. Two validation entries skip the
-joystick-presence check now, not one: a keyboard in device 3 must not have
-its saved selection reset for lack of a stick.
+legacy profiles is zeroing the rest. Three validation entries skip the
+joystick-presence check now: devices 2, 3 and 4. A keyboard in device 3 must
+not have its saved selection reset for lack of a stick.
+
+Twin-stick, device 2, reads the pad through XInput and needs no legacy
+joystick either. While its entry kept the check, a launch where `joyGetPosEx`
+found no pad for a player saved on twin-stick set both players to the gamepad
+and skipped the ini load. That skipped `asm/iniall.asm` too, so the stick
+thresholds stayed 0 and a stick resting slightly off centre moved the machine.
 
 A last common check also demanded the DirectInput joystick subsystem
 whenever either player's saved device was 3 or 7, forcing both to the

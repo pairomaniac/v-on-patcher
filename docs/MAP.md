@@ -37,15 +37,15 @@ is stale, so the line numbers are current.
 | 2677–3040 | widescreen apply: `hires_install`, section append, F4 table | `def hires_install(buf, width` |
 | 3041–3152 | disc images table, `Build` class, annex order | `DISC_IMAGES = {` |
 | 3153–5304 | the five builds: symbols, caves, site maps, `unsupported()` | `RETAIL = Build('English reta` |
-| 5305–7079 | generated site maps for three builds (`tools/buildsites.py`), the PowerVR one by hand | `# SITES JPRE BEGIN` |
-| 7080–18877 | the blobs, `BLOBS`, and `link()` | `BLOBS = {` |
-| 18878–19946 | banner and credit bitmaps, tile expansion | `LEVERS_CODE = link('LEVERS',` |
-| 19947–21026 | the patch table: `FEATURES`, `BY_KEY`, labels, tips, apply order | `FEATURES = [` |
-| 21027–22043 | ripping (`RAW = 2352`) and installing (`LOGICAL = 2048`) | `# --- ripping --------------` |
-| 22044–22991 | netplay setup, `SYNC_SITES`, cnc-ddraw, CD audio | `# --- netplay --------------` |
-| 22992–23527 | `Patcher`: reading a file, applying, restoring | `class Patcher:` |
-| 23528–24110 | the logo and icon (`tools/assets.py`), then the window strings | `# ASSETS BLOB BEGIN - tools/` |
-| 24111–26349 | the window (`run_tk`), the CLI, `main` | `def run_tk():` |
+| 5305–7083 | generated site maps for three builds (`tools/buildsites.py`), the PowerVR one by hand | `# SITES JPRE BEGIN` |
+| 7084–18881 | the blobs, `BLOBS`, and `link()` | `BLOBS = {` |
+| 18882–19950 | banner and credit bitmaps, tile expansion | `LEVERS_CODE = link('LEVERS',` |
+| 19951–21034 | the patch table: `FEATURES`, `BY_KEY`, labels, tips, apply order | `FEATURES = [` |
+| 21035–22051 | ripping (`RAW = 2352`) and installing (`LOGICAL = 2048`) | `# --- ripping --------------` |
+| 22052–22999 | netplay setup, `SYNC_SITES`, cnc-ddraw, CD audio | `# --- netplay --------------` |
+| 23000–23535 | `Patcher`: reading a file, applying, restoring | `class Patcher:` |
+| 23536–24118 | the logo and icon (`tools/assets.py`), then the window strings | `# ASSETS BLOB BEGIN - tools/` |
+| 24119–26357 | the window (`run_tk`), the CLI, `main` | `def run_tk():` |
 <!-- REGIONS END -->
 
 ## 3. `v_on.exe`
@@ -183,7 +183,7 @@ within 16 KB of each other.
 | dinput | 1 | found by bytes: the `SetCooperativeLevel` flags push |
 | activate | 5 | `0x5b1520`, `0x5c56a2–0x5c6326`, the annex |
 | hires | 263 | 40 runs from `0x422f20` to `0x6c85f0`; the table above marks them |
-| padxinput | 90 | `0x442ea8`, `0x495aa0–0x49813a`, `0x5bcd3b`, `0x5c5eac–0x5c5f0e`, `.data 0x66ad60–0x66da8c`, `.rsrc`, the annex |
+| padxinput | 91 | `0x442ea8`, `0x495aa0–0x49813a`, `0x5bcd3b`, `0x5c5eac–0x5c5f0e`, `.data 0x66ad60–0x66da8c`, `.rsrc`, the annex |
 | nodisc | 1 | `0x5c82d4`, plus its section |
 | debugbox | 6 | `0x5c5942–0x5c597e`, the annex, plus its section |
 | defaults | 6 | `0x50b8d7–0x50bdc4` |
